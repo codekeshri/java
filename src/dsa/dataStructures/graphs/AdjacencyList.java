@@ -1,4 +1,4 @@
-package com.arvind.dataStructures.graphs;
+package dsa.dataStructures.graphs;
 
 public class AdjacencyList {
 }

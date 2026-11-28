@@ -1,7 +1,5 @@
 package binarySearch;
 
-import fundamentals.Array;
-
 import java.util.Arrays;
 
 public class BinarySearch {
